@@ -1,0 +1,11 @@
+scrape_env/
+
+scrape/trash.ipynb
+scrape/linkedin_cookies.pkl
+scrape/creds.py
+scrape/data.py
+
+
+linkedin_cookies.pkl
+msedgedriver.exe
+scrape.ipynb
